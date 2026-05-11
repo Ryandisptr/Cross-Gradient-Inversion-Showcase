@@ -25,5 +25,5 @@ This repository serves as a portfolio showcase for my research on developing a r
 If you are a university representative, researcher, or recruiter interested in the technical details, algorithm architecture, or potential collaboration, please feel free to reach out to me directly!
 
 **📫 Contact & Connect:**
-* LinkedIn: [(https://www.linkedin.com/feed/)](https://www.linkedin.com/in/muhammad-ryandi/)]
+* LinkedIn: [(https://www.linkedin.com/in/muhammad-ryandi/)]
 * Email: [ryandi2306@gmail.com]
