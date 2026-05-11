@@ -13,9 +13,7 @@ This repository serves as a portfolio showcase for my research on developing a r
 
 ## Inversion Results & Visualization
 <img width="896" height="672" alt="density_iter_030" src="https://github.com/user-attachments/assets/75f446ca-73ac-4e16-b478-a9cddf4d8815" />
-<img width="896" height="672" alt="gravity_curve_iter_030" src="https://github.com/user-attachments/assets/95d01013-47f6-40ec-837b-da4507f688f6" />
 <img width="896" height="672" alt="resistivity_iter_030" src="https://github.com/user-attachments/assets/b5a1cfb8-90d6-4256-ae3c-4e16260d3131" />
-<img width="1050" height="910" alt="mt_fit_MT-39_iter_030" src="https://github.com/user-attachments/assets/6c5c139b-660d-4134-bfde-3a49ad2e75a4" />
 
 ## 💻 Tech Stack
 * **Language:** Python
